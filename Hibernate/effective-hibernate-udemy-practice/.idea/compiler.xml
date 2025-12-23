@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="batching-practice" options="-parameters" />
+      <module name="batching-practice.main" options="-parameters" />
+      <module name="batching-practice.test" options="-parameters" />
+      <module name="concurrency-control-practice" options="-parameters" />
+      <module name="concurrency-control-practice.main" options="-parameters" />
+      <module name="concurrency-control-practice.test" options="-parameters" />
+      <module name="entity-transitions-practice" options="-parameters" />
+      <module name="entity-transitions-practice.main" options="-parameters" />
+      <module name="entity-transitions-practice.test" options="-parameters" />
+      <module name="lazy-loading-practice" options="-parameters" />
+      <module name="lazy-loading-practice.main" options="-parameters" />
+      <module name="lazy-loading-practice.test" options="-parameters" />
+      <module name="projections-practice" options="-parameters" />
+      <module name="projections-practice.main" options="-parameters" />
+      <module name="projections-practice.test" options="-parameters" />
+    </option>
+  </component>
+</project>

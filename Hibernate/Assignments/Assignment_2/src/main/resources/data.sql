@@ -1,0 +1,1 @@
+INSERT INTO products (id,name,stock) VALUES (1, 'T-Shirt', 10);
